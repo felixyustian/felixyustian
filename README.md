@@ -194,8 +194,10 @@ Languages        │ Indonesian & Javanese (Native) · English — TOEFL iBT 80 
 Recent apps and tools in private repositories (no public code):
 
 - **NexaPaw HQ** — a 3D virtual office where my AI coding agents work, each with its own room and routine.
-- **NexaPaw Buddy** — a small desktop and phone companion that shows what my Claude Code sessions are doing and opens the NexaPaw Assistant chat.
+- **NexaPaw Buddy** — a small desktop and phone companion that shows what my Claude Code sessions are doing, keeps an eye on token use and plan limits, and opens the NexaPaw Assistant chat.
 - **Link2Mac** — links an Android phone to a Mac: notifications, messages, files, the clipboard and screen mirroring.
+- **Furball Frenzy** — an original 3D critter kart racer for Android, iPhone, iPad and the Mac, with eight racers, four tracks and AI rivals, playable offline.
+- **Finder Cut** — adds Cut and Paste to Finder's right-click menu on macOS, so files can be moved the way they are on Windows.
 - **Notch Pulse** — animates the Mac's camera notch, Dynamic Island style, when charging, getting notifications and locking.
 - **VOD Downloader** — download videos or MP3s from popular video sites and get AI summaries of them, on macOS, Windows and Android.
 - **BatteryRing** — a battery and notification light ring around the phone's front camera, with charging animations.
