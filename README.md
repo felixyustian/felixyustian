@@ -2,7 +2,7 @@
 
 ### Senior Computer Vision Engineer & CV Team Lead | Edge AI & ML Systems Architect | LLM & Agentic Systems
 
-Senior AI/ML engineer and researcher with **10+ years** of building and deploying intelligent autonomous systems — from **Edge AI** (TensorRT, NVIDIA Jetson) and real-time computer-vision pipelines to **LLM-powered agentic workflows** (LangChain, LangGraph, MCP). I bridge hardware-level optimization and high-level AI architecture: sub-66.7 ms latency on 15 simultaneous 1080p streams with TensorRT FP16 on one end, enterprise agentic systems for banking risk and fraud analytics on the other.
+Senior AI/ML engineer and researcher with **10+ years** of building and deploying intelligent autonomous systems — from **Edge AI** (TensorRT, NVIDIA Jetson) and real-time computer-vision pipelines to **LLM-powered agentic workflows** (LangChain, LangGraph, MCP). I bridge hardware-level optimization and high-level AI architecture: an edge PPE-monitoring system designed for 15 simultaneous 1080p streams, with YOLO11s inference cut from 7.71 ms to 2.89 ms using TensorRT FP16 (benchmarked on an NVIDIA T4) on one end, enterprise agentic systems for banking risk and fraud analytics on the other.
 
 Now **Senior Computer Vision Engineer & CV Team Lead at Sigmawave AI (Singapore)**, leading multi-camera computer-vision systems for edge deployment, and **AI Architect & Technical Lead at V-TEKI**.
 
@@ -91,7 +91,7 @@ Languages        │ Indonesian & Javanese (Native) · English — TOEFL iBT 80 
   `Python · NumPy · OpenCV · optional torchvision`
 
 - **[PPE_Detection_TensorRT](https://github.com/felixyustian/PPE_Detection_TensorRT)**
-  Enterprise-grade PPE compliance monitoring on **NVIDIA Jetson**: YOLOv11 with TensorRT FP16 quantization and **zero mAP degradation**, PyTorch Forward Hooks for Layer-Collapse mitigation, and an async FastAPI gateway handling **15 simultaneous 1080p RTSP streams at ≤66.7 ms latency**. Domain-Driven Design architecture.
+  PPE compliance monitoring architecture for **NVIDIA Jetson**, designed for **15 simultaneous 1080p RTSP streams within a 66.7 ms per-batch latency budget**. TensorRT FP16 cut YOLO11s inference from **7.71 ms to 2.89 ms**, benchmarked on an NVIDIA T4 with one image at a time. Includes PyTorch Forward Hooks for Layer-Collapse analysis, an async FastAPI gateway and a Domain-Driven Design architecture.
   `Python · PyTorch · TensorRT · YOLOv11 · FastAPI · Docker · NVIDIA Jetson · C++`
 
 - **[kyc-vision-system](https://github.com/felixyustian/kyc-vision-system)**
